@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Verification"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Enter Code"
+            android:textSize="18sp"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="We sent a 6-digit code to your email."
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginTop="6dp" />
+
+        <!-- OTP BOXES -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="24dp">
+
+            <EditText
+                android:id="@+id/otp1"
+                style="@style/OtpBox"/>
+
+            <EditText
+                android:id="@+id/otp2"
+                style="@style/OtpBox"/>
+
+            <EditText
+                android:id="@+id/otp3"
+                style="@style/OtpBox"/>
+
+            <EditText
+                android:id="@+id/otp4"
+                style="@style/OtpBox"/>
+
+            <EditText
+                android:id="@+id/otp5"
+                style="@style/OtpBox"/>
+
+            <EditText
+                android:id="@+id/otp6"
+                style="@style/OtpBox"/>
+
+        </LinearLayout>
+
+        <!-- Verify Button -->
+        <Button
+            android:id="@+id/btnVerify"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Verify"
+            android:layout_marginTop="32dp" />
+
+        <!-- Resend -->
+        <TextView
+            android:id="@+id/tvResend"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Didn't receive code? Resend"
+            android:textColor="@android:color/holo_blue_dark"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+</ScrollView>

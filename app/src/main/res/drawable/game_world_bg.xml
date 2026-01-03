@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- SKY -->
+    <item>
+        <shape>
+            <gradient
+                android:startColor="#CFE9FF"
+                android:endColor="#EAF6FF"
+                android:angle="270"/>
+            <corners android:radius="22dp"/>
+        </shape>
+    </item>
+
+    <!-- CLOUD 1 -->
+    <item android:left="20dp" android:top="18dp">
+        <shape android:shape="oval">
+            <size android:width="90dp" android:height="28dp"/>
+            <solid android:color="#AAFFFFFF"/>
+        </shape>
+    </item>
+
+    <!-- CLOUD 2 -->
+    <item android:right="30dp" android:top="40dp">
+        <shape android:shape="oval">
+            <size android:width="120dp" android:height="32dp"/>
+            <solid android:color="#99FFFFFF"/>
+        </shape>
+    </item>
+
+    <!-- BUILDINGS (BACKGROUND STRIP) -->
+    <item android:bottom="44dp">
+        <shape>
+            <solid android:color="#D0D7E2"/>
+            <size android:height="46dp"/>
+        </shape>
+    </item>
+
+    <!-- BUILDING BLOCKS -->
+    <item android:left="24dp" android:bottom="44dp">
+        <shape>
+            <solid android:color="#B8C1CE"/>
+            <size android:width="28dp" android:height="60dp"/>
+        </shape>
+    </item>
+
+    <item android:left="70dp" android:bottom="44dp">
+        <shape>
+            <solid android:color="#AEB8C6"/>
+            <size android:width="36dp" android:height="72dp"/>
+        </shape>
+    </item>
+
+    <item android:right="60dp" android:bottom="44dp">
+        <shape>
+            <solid android:color="#A0AABA"/>
+            <size android:width="42dp" android:height="68dp"/>
+        </shape>
+    </item>
+
+    <!-- GRASS -->
+    <item android:bottom="0dp">
+        <shape>
+            <solid android:color="#4CAF50"/>
+            <size android:height="44dp"/>
+        </shape>
+    </item>
+
+</layer-list>

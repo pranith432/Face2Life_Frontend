@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F9F5FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <!-- Top Image -->
+        <ImageView
+            android:id="@+id/imgPermission"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:src="@drawable/permission_image"
+            android:contentDescription="Permission illustration"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Permissions"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:textAlignment="center"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Subtitle -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Camera &amp; Notifications are required for best experience."
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:textAlignment="center"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Camera Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#EEF2FF"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📷 Camera Access\nUsed to analyze your face"
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:textAlignment="center"/>
+        </LinearLayout>
+
+        <!-- Notification Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#E8F5E9"
+            android:padding="16dp"
+            android:layout_marginBottom="28dp"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🔔 Notifications\nDaily reminders &amp; insights"
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:textAlignment="center"/>
+        </LinearLayout>
+
+        <!-- Allow Button -->
+        <Button
+            android:id="@+id/btnAllow"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Allow Access"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#5A4CF0"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Maybe Later -->
+        <TextView
+            android:id="@+id/tvLater"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Maybe Later"
+            android:textSize="14sp"
+            android:textColor="#666666"/>
+
+    </LinearLayout>
+
+</ScrollView>

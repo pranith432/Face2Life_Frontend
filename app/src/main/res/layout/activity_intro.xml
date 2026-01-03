@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#F9F5FF">
+
+    <!-- Image -->
+    <ImageView
+        android:id="@+id/imgIntro"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:layout_marginBottom="12dp"
+        android:src="@drawable/intro_image"
+        android:scaleType="fitCenter"
+        android:contentDescription="Intro Image"/>
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Discover Your Best Self"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:textAlignment="center"/>
+
+    <!-- Subtitle -->
+    <TextView
+        android:id="@+id/tvSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Through Your Face"
+        android:textSize="16sp"
+        android:textColor="#6C63FF"
+        android:layout_marginTop="6dp"
+        android:textAlignment="center"/>
+
+    <!-- Description -->
+    <TextView
+        android:id="@+id/tvDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Get personalized insights on sleep, stress and health by taking a quick selfie."
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:textAlignment="center"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Button -->
+    <Button
+        android:id="@+id/btnGetStarted"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Get Started"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#6C63FF"/>
+
+</LinearLayout>

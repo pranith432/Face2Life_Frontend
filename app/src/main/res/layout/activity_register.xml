@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F9F5FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Create Account"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Full Name -->
+        <EditText
+            android:id="@+id/etFullName"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Full Name"
+            android:inputType="textPersonName"
+            android:background="@drawable/rounded_edittext"
+            android:padding="14dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Email Address"
+            android:inputType="textEmailAddress"
+            android:background="@drawable/rounded_edittext"
+            android:padding="14dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Password -->
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:background="@drawable/rounded_edittext"
+            android:padding="14dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Password Rules -->
+        <TextView
+            android:id="@+id/tvLen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• At least 8 characters"
+            android:textSize="13sp"
+            android:textColor="#777777"/>
+
+        <TextView
+            android:id="@+id/tvUpper"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• At least 1 uppercase letter (A–Z)"
+            android:textSize="13sp"
+            android:textColor="#777777"/>
+
+        <TextView
+            android:id="@+id/tvLower"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• At least 1 lowercase letter (a–z)"
+            android:textSize="13sp"
+            android:textColor="#777777"/>
+
+        <TextView
+            android:id="@+id/tvDigit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• At least 1 number (0–9)"
+            android:textSize="13sp"
+            android:textColor="#777777"/>
+
+        <TextView
+            android:id="@+id/tvSpecial"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• At least 1 special character (@#$%&amp;!)"
+            android:textSize="13sp"
+            android:textColor="#777777"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Confirm Password -->
+        <EditText
+            android:id="@+id/etConfirmPassword"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Confirm Password"
+            android:inputType="textPassword"
+            android:background="@drawable/rounded_edittext"
+            android:padding="14dp"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Create Account Button -->
+        <Button
+            android:id="@+id/btnCreateAccount"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="CREATE ACCOUNT"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6C63FF"/>
+
+    </LinearLayout>
+
+</ScrollView>

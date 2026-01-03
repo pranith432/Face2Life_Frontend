@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Face2Life</string>
+    <string name="verification">Verification</string>
+    <string name="app_tagline">AI Lifestyle Insights Through Your Face</string>
+    <string name="logo_desc">Face2Life Logo</string>
+    <string name="back">Back</string>
+    <string name="daily_wellness_tips">Daily Wellness Tips</string>
+</resources>

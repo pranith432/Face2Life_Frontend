@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.face2life">
+
+    <!-- ================= PERMISSIONS ================= -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Camera hardware optional -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <!-- ================= APPLICATION ================= -->
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/Theme.Face2Life.Launch"
+        tools:targetApi="33">
+
+        <!-- ========== SPLASH / LAUNCHER ========== -->
+        <activity
+            android:name=".activities.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Face2Life.Launch">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- UCrop -->
+        <activity
+            android:name="com.yalantis.ucrop.UCropActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+            android:exported="false" />
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <!-- File Provider -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        <activity
+            android:name=".activities.ChatActivity"
+            android:exported="false" />
+
+
+        <!-- ========== AUTH FLOW ========== -->
+        <activity android:name=".activities.LoginActivity" android:exported="false" />
+        <activity android:name=".activities.RegisterActivity" android:exported="false" />
+        <activity android:name=".activities.OtpActivity" android:exported="false" />
+        <activity android:name=".activities.ForgotPasswordActivity" android:exported="false" />
+        <activity android:name=".activities.ResetPasswordActivity" android:exported="false" />
+        <activity android:name=".activities.ChangePasswordActivity" android:exported="false" />
+
+        <!-- ========== INTRO / INFO ========== -->
+        <activity android:name=".activities.IntroActivity" android:exported="false" />
+        <activity android:name=".activities.WhyFaceActivity" android:exported="false" />
+        <activity android:name=".activities.PrivacyActivity" android:exported="false" />
+
+        <!-- ========== AI FLOW ========== -->
+        <activity android:name=".activities.PermissionActivity" android:exported="false" />
+        <activity android:name=".activities.ScanSetupActivity" android:exported="false" />
+        <activity android:name=".activities.AnalyzeActivity" android:exported="false" />
+        <activity android:name=".activities.ResultActivity" android:exported="false" />
+
+        <!-- ========== HOME & PROFILE ========== -->
+        <activity android:name=".activities.HomeActivity" android:exported="false" />
+        <activity android:name=".activities.ProfileActivity" android:exported="false" />
+        <activity android:name=".activities.EditProfileActivity" android:exported="false" />
+        <activity android:name=".activities.TipsActivity" android:exported="false" />
+        <activity android:name=".activities.HelpActivity" android:exported="false" />
+        <activity android:name=".activities.PrivacySecurityActivity" android:exported="false" />
+
+        <!-- Game -->
+        <activity
+            android:name=".activities.GameActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>
